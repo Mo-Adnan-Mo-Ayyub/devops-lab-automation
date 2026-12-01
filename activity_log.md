@@ -392,3 +392,4 @@ Activity log
 - [2026-11-28 13:23:46] Updated README with new DevOps insight.
 - [2026-11-29 13:38:56] Minor cleanup to scripts and infra docs.
 - [2026-11-30 15:55:32] Updated README with new DevOps insight.
+- [2026-12-01 22:56:17] Tweaked CI pipeline for better caching.
