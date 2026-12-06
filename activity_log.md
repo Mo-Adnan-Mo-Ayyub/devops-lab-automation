@@ -396,3 +396,4 @@ Activity log
 - [2026-12-03 04:04:00] Improved container image security layers.
 - [2026-12-04 05:25:41] Updated README with new DevOps insight.
 - [2026-12-05 13:35:34] Tweaked CI pipeline for better caching.
+- [2026-12-06 13:47:46] Tweaked CI pipeline for better caching.
