@@ -405,3 +405,4 @@ Details: Tried out a short snippet and noted the result.
 - Tweaked CI pipeline for better caching.
 - Improved container image security layers.
 - Refined Terraform config for reliability.
+- Updated README with new DevOps insight.
