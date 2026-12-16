@@ -405,3 +405,4 @@ Activity log
 - [2026-12-12 19:55:25] Refined Terraform config for reliability.
 - [2026-12-13 19:20:12] Minor cleanup to scripts and infra docs.
 - [2026-12-14 21:20:47] Improved container image security layers.
+- [2026-12-16 00:36:05] Updated README with new DevOps insight.
