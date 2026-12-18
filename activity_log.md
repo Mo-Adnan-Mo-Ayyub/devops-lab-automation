@@ -408,3 +408,4 @@ Activity log
 - [2026-12-16 00:36:05] Updated README with new DevOps insight.
 - [2026-12-16 15:31:03] Updated README with new DevOps insight.
 - [2026-12-17 11:08:42] Tweaked CI pipeline for better caching.
+- [2026-12-18 10:41:43] Refined Terraform config for reliability.
