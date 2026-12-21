@@ -411,3 +411,4 @@ Activity log
 - [2026-12-18 10:41:43] Refined Terraform config for reliability.
 - [2026-12-19 10:13:20] Minor cleanup to scripts and infra docs.
 - [2026-12-20 10:17:28] Updated README with new DevOps insight.
+- [2026-12-21 12:08:15] Refined Terraform config for reliability.
