@@ -416,3 +416,4 @@ Activity log
 - [2026-12-23 11:42:39] Updated README with new DevOps insight.
 - [2026-12-24 11:48:00] Minor cleanup to scripts and infra docs.
 - [2026-12-25 11:41:44] Updated README with new DevOps insight.
+- [2026-12-26 11:10:45] Minor cleanup to scripts and infra docs.
